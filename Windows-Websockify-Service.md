@@ -6,6 +6,7 @@ The "noVNC Websocket Service.exe" file is a windows service wrapper created with
 https://github.com/downloads/kanaka/websockify/Websockify%20Windows%20Service.zip
 
 2. To add this service to a Windows PC you need to run the commandline as administrator and then run this line:
+
 sc create "noVNC Websocket Server" binPath= "PATH TO Executable eg C:\noVNC\utils\Windows\noVNC Websocket Service.exe" DisplayName= "noVNC Websocket Server"
 
 3. Once this is run you will be able to access the service via Control Panel > Admin Tools > Services. In here you can specify whether you want the service to run automatically and start/stop the service.
