@@ -1,7 +1,7 @@
 ### Wiki Pages
 
-- [websock.js API](wiki/websock.js)
+- [websock.js API](websock.js)
 
-- [Compiling Websockify as Windows Executable](wiki/Compiling-Websockify-as-Windows-Executable)
+- [Compiling Websockify as Windows Executable](Compiling-Websockify-as-Windows-Executable)
 
-- [Windows Websockify Service](wiki/Windows-Websockify-Service)
+- [Windows Websockify Service](Windows-Websockify-Service)
