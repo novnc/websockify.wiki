@@ -18,6 +18,7 @@ implementations compared with the primary python implementation:
         <th>other/websockify.js</th>
         <th>other/websockify.rb</th>
         <th>other/kumina</th>
+        <th>other/websockify.clj</th>
         <th>VNCAuthProxy 1</th>
     </tr> <tr>
         <th>Language</th>
@@ -26,14 +27,16 @@ implementations compared with the primary python implementation:
         <td>Node (node.js)</td>
         <td>Ruby</td>
         <td>C</td>
+        <td>Clojure</td>
         <td>python (twisted)</td>
     </tr> <tr>
-        <th>Multiproc</th>
+        <th>Multiproc / threaded</th>
         <td>yes</td>
         <td>yes</td>
         <td>yes</td>
         <td>no</td>
         <td>via inetd</td>
+        <td>yes</td>
         <td>yes</td>
     </tr> <tr>
         <th>Daemon</th>
@@ -42,6 +45,7 @@ implementations compared with the primary python implementation:
         <td>no</td>
         <td>no</td>
         <td>via inetd</td>
+        <td>no</td>
         <td>yes</td>
     </tr> <tr>
         <th>SSL wss</th>
@@ -50,6 +54,7 @@ implementations compared with the primary python implementation:
         <td>no</td>
         <td>no</td>
         <td>no</td>
+        <td>?</td>
         <td>yes</td>
     </tr> <tr>
         <th>Flash Policy Server</th>
@@ -59,9 +64,11 @@ implementations compared with the primary python implementation:
         <td>no</td>
         <td>yes</td>
         <td>no</td>
+        <td>no</td>
     </tr> <tr>
         <th>Session Record</th>
         <td>yes</td>
+        <td>no</td>
         <td>no</td>
         <td>no</td>
         <td>no</td>
@@ -74,10 +81,12 @@ implementations compared with the primary python implementation:
         <td>no</td>
         <td>no</td>
         <td>no</td>
+        <td>yes</td>
         <td>no</td>
     </tr> <tr>
         <th>Program Wrap</th>
         <td>yes</td>
+        <td>no</td>
         <td>no</td>
         <td>no</td>
         <td>no</td>
@@ -91,6 +100,7 @@ implementations compared with the primary python implementation:
         <td>no</td>
         <td>yes</td>
         <td>no</td>
+        <td>no</td>
     </tr> <tr>
         <th>Hixie 75</th>
         <td>yes</td>
@@ -98,6 +108,7 @@ implementations compared with the primary python implementation:
         <td>yes</td>
         <td>no</td>
         <td>no</td>
+        <td>?</td>
         <td>no</td>
     </tr> <tr>
         <th>Hixie 76</th>
@@ -107,11 +118,13 @@ implementations compared with the primary python implementation:
         <td>yes</td>
         <td>yes</td>
         <td>yes</td>
+        <td>yes</td>
     </tr> <tr>
-        <th>IETF/HyBi (07+)</th>
+        <th>IETF 6455 / HyBi (07+)</th>
         <td>yes</td>
         <td>no</td>
         <td>no</td>
+        <td>yes</td>
         <td>yes</td>
         <td>yes</td>
         <td>yes</td>
