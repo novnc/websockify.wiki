@@ -14,11 +14,11 @@ implementations compared with the primary python implementation:
     <tr>
         <th>Program</th>
         <th>websockify</th>
-        <th>other/websockify</th>
-        <th>other/websockify.js</th>
-        <th>other/websockify.rb</th>
-        <th>other/kumina</th>
-        <th>other/websockify.clj</th>
+        <th>other / websockify</th>
+        <th>other / websockify.js</th>
+        <th>other / websockify.rb</th>
+        <th>other / kumina</th>
+        <th>other / websockify.clj</th>
         <th>VNCAuthProxy 1</th>
     </tr> <tr>
         <th>Language</th>
