@@ -1,10 +1,10 @@
 ### Wiki Pages
 
-- [Feature Matrix](Implementations_Matrix) - primary python version
+- [Feature Matrix](wiki/Implementations_Matrix) - primary python version
   compared to other implementations
 
-- [websock.js API](websock.js)
+- [websock.js API](wiki/websock.js)
 
-- [Compiling Websockify as Windows Executable](Compiling-Websockify-as-Windows-Executable)
+- [Compiling Websockify as Windows Executable](wiki/Compiling-Websockify-as-Windows-Executable)
 
-- [Windows Websockify Service](Windows-Websockify-Service)
+- [Windows Websockify Service](wiki/Windows-Websockify-Service)
