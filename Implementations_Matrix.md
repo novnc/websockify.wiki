@@ -122,7 +122,7 @@ implementations compared with the primary python implementation:
     </tr> <tr>
         <th>IETF 6455 / HyBi (07+)</th>
         <td>yes</td>
-        <td>no</td>
+        <td>yes</td>
         <td>no</td>
         <td>yes</td>
         <td>yes</td>
