@@ -97,6 +97,21 @@ implementations compared with the primary python implementation.
     </tr>
 </table>
 
+* Note 1: [kumina/wsproxy](https://github.com/kumina/wsproxy) was created by Ed
+  Schouten. He wrote a [blog post](https://blog.kumina.nl/2011/06/proxying-and-multiplexing-novnc-using-wsproxy/) about this implemenation.
+
+* Note 2:
+  [VNCAuthProxy](http://code.osuosl.org/projects/twisted-vncauthproxy)
+  is part of Ganeti Web Manger and is not included with websockify.
+
+* Note 3:
+  [Java-Websockify](https://github.com/jribble/Java-Websockify) is
+  a separate project maintained by Jarrod Ribble.
+
+* Note 4: to use SSL/wss with python 2.5 or older, see the following
+  section on *Building the Python ssl module*.
+
+
 ## Additional Features
 
 <table>
@@ -149,7 +164,7 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
     </tr> <tr>
-        <th>kumina/wsproxy 1</th>
+        <th>kumina/wsproxy</th>
         <td>via inetd</td>
         <td>no</td>
         <td>via inetd</td>
@@ -157,7 +172,7 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <th>yes</th>
     </tr> <tr>
-        <th>VNCAuthProxy 2</th>
+        <th>VNCAuthProxy</th>
         <td>no</td>
         <th>yes</th>
         <th>yes</th>
@@ -165,30 +180,16 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
     </tr> <tr>
-        <th>Java-WebSockify 3</th>
-        <td>?</td>
-        <td>?</td>
-        <td>?</td>
+        <th>Java-WebSockify</th>
+        <td>no</td>
+        <td>yes</td>
+        <td>no</td>
         <td>no</td>
         <td>no</td>
         <td>no</td>
     </tr>
 </table>
 
-
-* Note 1: [kumina/wsproxy](https://github.com/kumina/wsproxy) was created by Ed
-  Schouten. He wrote a [blog post](https://blog.kumina.nl/2011/06/proxying-and-multiplexing-novnc-using-wsproxy/) about this implemenation.
-
-* Note 2:
-  [VNCAuthProxy](http://code.osuosl.org/projects/twisted-vncauthproxy)
-  is part of Ganeti Web Manger and is not included with websockify.
-
-* Note 3:
-  [Java-Websockify](https://github.com/jribble/Java-Websockify) is
-  a separate project maintained by Jarrod Ribble.
-
-* Note 4: to use SSL/wss with python 2.5 or older, see the following
-  section on *Building the Python ssl module*.
 
 
 Protocol draft/specification links:
