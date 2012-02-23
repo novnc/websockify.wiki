@@ -59,21 +59,21 @@ implementations compared with the primary python implementation.
         <th>yes</th>
         <th>yes</th>
     </tr> <tr>
-        <th>kumina/wsproxy 1</th>
-        <td>C</td>
-        <td>no</td>
-        <th>yes</th>
-        <td>no</td>
-        <td>no</td>
-        <th>yes</th>
-        <th>yes</th>
-    </tr> <tr>
         <th>other / websockify.clj</th>
         <td>Clojure</td>
         <td>?</td>
         <td>no</td>
         <th>yes</th>
         <td>?</td>
+        <th>yes</th>
+        <th>yes</th>
+    </tr> <tr>
+        <th>kumina/wsproxy 1</th>
+        <td>C</td>
+        <td>no</td>
+        <th>yes</th>
+        <td>no</td>
+        <td>no</td>
         <th>yes</th>
         <th>yes</th>
     </tr> <tr>
@@ -141,14 +141,6 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
     </tr> <tr>
-        <th>kumina/wsproxy 1</th>
-        <td>via inetd</td>
-        <td>no</td>
-        <td>via inetd</td>
-        <td>no</td>
-        <td>no</td>
-        <th>yes</th>
-    </tr> <tr>
         <th>other / websockify.clj</th>
         <td>no</td>
         <th>yes</th>
@@ -156,6 +148,14 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
         <td>no</td>
+    </tr> <tr>
+        <th>kumina/wsproxy 1</th>
+        <td>via inetd</td>
+        <td>no</td>
+        <td>via inetd</td>
+        <td>no</td>
+        <td>no</td>
+        <th>yes</th>
     </tr> <tr>
         <th>VNCAuthProxy 2</th>
         <td>no</td>
