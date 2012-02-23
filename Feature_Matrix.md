@@ -25,7 +25,7 @@ implementations compared with the primary python implementation.
     </tr> <tr>
         <th>websockify</th>
         <td>python</td>
-        <th>yes</th>
+        <th>yes 4</th>
         <th>yes</th>
         <th>yes</th>
         <th>yes</th>
@@ -59,7 +59,7 @@ implementations compared with the primary python implementation.
         <th>yes</th>
         <th>yes</th>
     </tr> <tr>
-        <th>other / kumina.c</th>
+        <th>other / kumina.c 1</th>
         <td>C</td>
         <td>no</td>
         <th>yes</th>
@@ -77,7 +77,7 @@ implementations compared with the primary python implementation.
         <th>yes</th>
         <th>yes</th>
     </tr> <tr>
-        <th>VNCAuthProxy 1</th>
+        <th>VNCAuthProxy 2</th>
         <td>python (twisted)</td>
         <th>yes</th>
         <td>no</td>
@@ -86,7 +86,7 @@ implementations compared with the primary python implementation.
         <th>yes</th>
         <th>yes</th>
     </tr> <tr>
-        <th>Java-WebSockify 2</th>
+        <th>Java-WebSockify 3</th>
         <td>Java</td>
         <th>yes</th>
         <td>no</td>
@@ -141,7 +141,7 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
     </tr> <tr>
-        <th>other / kumina.c</th>
+        <th>other / kumina.c 1</th>
         <td>via inetd</td>
         <td>no</td>
         <td>via inetd</td>
@@ -157,7 +157,7 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
     </tr> <tr>
-        <th>VNCAuthProxy 1</th>
+        <th>VNCAuthProxy 2</th>
         <td>no</td>
         <th>yes</th>
         <th>yes</th>
@@ -165,7 +165,7 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
     </tr> <tr>
-        <th>Java-WebSockify 2</th>
+        <th>Java-WebSockify 3</th>
         <td>?</td>
         <td>?</td>
         <td>?</td>
@@ -176,15 +176,19 @@ implementations compared with the primary python implementation.
 </table>
 
 
-* Note 1:
+* Note 1: The kumina implemenation of websockify was created by Ed
+  Schouten. He wrote a [blog post](https://blog.kumina.nl/2011/06/proxying-and-multiplexing-novnc-using-wsproxy/)
+  about this implemenation.
+
+* Note 2:
   [VNCAuthProxy](http://code.osuosl.org/projects/twisted-vncauthproxy)
   is part of Ganeti Web Manger and is not included with websockify.
 
-* Note 2:
+* Note 3:
   [Java-Websockify](https://github.com/jribble/Java-Websockify) is
   a separate project maintained by Jarrod Ribble.
 
-* Note 3: to use SSL/wss with python 2.5 or older, see the following
+* Note 4: to use SSL/wss with python 2.5 or older, see the following
   section on *Building the Python ssl module*.
 
 
