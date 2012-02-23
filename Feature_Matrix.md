@@ -44,11 +44,11 @@ implementations compared with the primary python implementation.
         <th>other / websockify.js</th>
         <td>Node.js</td>
         <td>no</td>
-        <td>yes</td>
-        <td>yes</td>
+        <th>yes</th>
+        <th>yes</th>
         <th>no</th>
         <th>yes</th>
-        <td>yes</td>
+        <th>yes</th>
     </tr> <tr>
         <th>other / websockify.rb</th>
         <td>Ruby</td>
