@@ -59,7 +59,7 @@ implementations compared with the primary python implementation.
         <th>yes</th>
         <th>yes</th>
     </tr> <tr>
-        <th>other / kumina.c 1</th>
+        <th>kumina/wsproxy 1</th>
         <td>C</td>
         <td>no</td>
         <th>yes</th>
@@ -141,7 +141,7 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
     </tr> <tr>
-        <th>other / kumina.c 1</th>
+        <th>kumina/wsproxy 1</th>
         <td>via inetd</td>
         <td>no</td>
         <td>via inetd</td>
@@ -176,9 +176,8 @@ implementations compared with the primary python implementation.
 </table>
 
 
-* Note 1: The kumina implemenation of websockify was created by Ed
-  Schouten. He wrote a [blog post](https://blog.kumina.nl/2011/06/proxying-and-multiplexing-novnc-using-wsproxy/)
-  about this implemenation.
+* Note 1: [kumina/wsproxy](https://github.com/kumina/wsproxy) was created by Ed
+  Schouten. He wrote a [blog post](https://blog.kumina.nl/2011/06/proxying-and-multiplexing-novnc-using-wsproxy/) about this implemenation.
 
 * Note 2:
   [VNCAuthProxy](http://code.osuosl.org/projects/twisted-vncauthproxy)
