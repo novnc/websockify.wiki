@@ -8,135 +8,183 @@ The alternate implementations are for experimentation and reference.
 ## Feature Matrix
 
 Here is the feature support matrix for the alternative websockify
-implementations compared with the primary python implementation:
+implementations compared with the primary python implementation.
+
+### Base Features
 
 <table>
     <tr>
-        <th>Program</th>
-        <th>websockify</th>
-        <th>other / websockify</th>
-        <th>other / websockify.js</th>
-        <th>other / websockify.rb</th>
-        <th>other / kumina</th>
-        <th>other / websockify.clj</th>
-        <th>VNCAuthProxy 1</th>
-    </tr> <tr>
+        <th>Name</th>
         <th>Language</th>
-        <td>python</td>
-        <td>C</td>
-        <td>Node (node.js)</td>
-        <td>Ruby</td>
-        <td>C</td>
-        <td>Clojure</td>
-        <td>python (twisted)</td>
-    </tr> <tr>
-        <th>Multiproc / threaded</th>
-        <td>yes</td>
-        <td>yes</td>
-        <td>yes</td>
-        <td>no</td>
-        <td>via inetd</td>
-        <td>yes</td>
-        <td>yes</td>
-    </tr> <tr>
-        <th>Daemon</th>
-        <td>yes</td>
-        <td>yes</td>
-        <td>no</td>
-        <td>no</td>
-        <td>via inetd</td>
-        <td>no</td>
-        <td>yes</td>
-    </tr> <tr>
-        <th>SSL wss</th>
-        <td>yes 2</td>
-        <td>yes</td>
-        <td>no</td>
-        <td>no</td>
-        <td>no</td>
-        <td>?</td>
-        <td>yes</td>
-    </tr> <tr>
+        <th>SSL/wss</th>
         <th>Flash Policy Server</th>
-        <td>yes</td>
-        <td>yes</td>
-        <td>no</td>
-        <td>no</td>
-        <td>yes</td>
-        <td>no</td>
-        <td>no</td>
-    </tr> <tr>
-        <th>Session Record</th>
-        <td>yes</td>
-        <td>no</td>
-        <td>no</td>
-        <td>no</td>
-        <td>no</td>
-        <td>no</td>
-        <td>no</td>
-    </tr> <tr>
         <th>Web Server</th>
-        <td>yes</td>
-        <td>no</td>
-        <td>no</td>
-        <td>no</td>
-        <td>no</td>
-        <td>yes</td>
-        <td>no</td>
-    </tr> <tr>
-        <th>Program Wrap</th>
-        <td>yes</td>
-        <td>no</td>
-        <td>no</td>
-        <td>no</td>
-        <td>no</td>
-        <td>no</td>
-        <td>no</td>
-    </tr> <tr>
-        <th>Multiple Targets</th>
-        <td>no</td>
-        <td>no</td>
-        <td>no</td>
-        <td>no</td>
-        <td>yes</td>
-        <td>no</td>
-        <td>no</td>
-    </tr> <tr>
         <th>Hixie 75</th>
-        <td>yes</td>
-        <td>yes</td>
-        <td>yes</td>
+        <th>Hixie 76 / HyBi 00</th>
+        <th>IETF 6455 / HyBi 07+</th>
+    </tr> <tr>
+        <th>websockify</th>
+        <td>python</td>
+        <th>yes</th>
+        <th>yes</th>
+        <th>yes</th>
+        <th>yes</th>
+        <th>yes</th>
+        <th>yes</th>
+    </tr> <tr>
+        <th>other / websockify.c</th>
+        <td>C</td>
+        <th>yes</th>
+        <th>yes</th>
+        <td>no</td>
+        <th>yes</th>
+        <th>yes</th>
+        <th>yes</th>
+    </tr> <tr>
+        <th>other / websockify.js</th>
+        <td>Node.js</td>
         <td>no</td>
         <td>no</td>
+        <td>no</td>
+        <th>yes</th>
+        <th>yes</th>
+        <td>no</td>
+    </tr> <tr>
+        <th>other / websockify.rb</th>
+        <td>Ruby</td>
+        <td>no</td>
+        <td>no</td>
+        <td>no</td>
+        <td>no</td>
+        <th>yes</th>
+        <th>yes</th>
+    </tr> <tr>
+        <th>other / kumina.c</th>
+        <td>C</td>
+        <td>no</td>
+        <th>yes</th>
+        <td>no</td>
+        <td>no</td>
+        <th>yes</th>
+        <th>yes</th>
+    </tr> <tr>
+        <th>other / websockify.clj</th>
+        <td>Clojure</td>
         <td>?</td>
         <td>no</td>
+        <th>yes</th>
+        <td>?</td>
+        <th>yes</th>
+        <th>yes</th>
     </tr> <tr>
-        <th>Hixie 76</th>
-        <td>yes</td>
-        <td>yes</td>
-        <td>yes</td>
-        <td>yes</td>
-        <td>yes</td>
-        <td>yes</td>
-        <td>yes</td>
-    </tr> <tr>
-        <th>IETF 6455 / HyBi (07+)</th>
-        <td>yes</td>
-        <td>yes</td>
+        <th>VNCAuthProxy 1</th>
+        <td>python (twisted)</td>
+        <th>yes</th>
         <td>no</td>
-        <td>yes</td>
-        <td>yes</td>
-        <td>yes</td>
-        <td>yes</td>
+        <td>no</td>
+        <td>no</td>
+        <th>yes</th>
+        <th>yes</th>
+    </tr> <tr>
+        <th>Java-WebSockify 2</th>
+        <td>Java</td>
+        <th>yes</th>
+        <td>no</td>
+        <td>no</td>
+        <td>no</td>
+        <td>no</td>
+        <th>yes</th>
+    </tr>
+</table>
+
+## Additional Features
+
+<table>
+    <tr>
+        <th>Name</th>
+        <th>Multiprocess</th>
+        <th>Multithreaded</th>
+        <th>Daemonize</th>
+        <th>Session Record</th>
+        <th>Program Wrap</th>
+        <th>Multiple Targets</th>
+    </tr> <tr>
+        <th>websockify</th>
+        <th>yes</th>
+        <td>no</td>
+        <th>yes</th>
+        <th>yes</th>
+        <th>yes</th>
+        <th>yes</th>
+    </tr> <tr>
+        <th>other / websockify.c</th>
+        <th>yes</th>
+        <td>no</td>
+        <th>yes</th>
+        <td>no</td>
+        <td>no</td>
+        <td>no</td>
+    </tr> <tr>
+        <th>other / websockify.js</th>
+        <th>yes</th>
+        <td>no</td>
+        <td>no</td>
+        <td>no</td>
+        <td>no</td>
+        <td>no</td>
+    </tr> <tr>
+        <th>other / websockify.rb</th>
+        <td>no</td>
+        <td>no</td>
+        <td>no</td>
+        <td>no</td>
+        <td>no</td>
+        <td>no</td>
+    </tr> <tr>
+        <th>other / kumina.c</th>
+        <td>via inetd</td>
+        <td>no</td>
+        <td>via inetd</td>
+        <td>no</td>
+        <td>no</td>
+        <td>no</td>
+    </tr> <tr>
+        <th>other / websockify.clj</th>
+        <td>no</td>
+        <th>yes</th>
+        <td>no</td>
+        <td>no</td>
+        <td>no</td>
+        <td>no</td>
+    </tr> <tr>
+        <th>VNCAuthProxy 1</th>
+        <td>no</td>
+        <th>yes</th>
+        <th>yes</th>
+        <td>no</td>
+        <td>no</td>
+        <td>no</td>
+    </tr> <tr>
+        <th>Java-WebSockify 2</th>
+        <td>?</td>
+        <td>?</td>
+        <td>?</td>
+        <td>no</td>
+        <td>no</td>
+        <td>no</td>
     </tr>
 </table>
 
 
 * Note 1:
-  [http://code.osuosl.org/projects/twisted-vncauthproxy](VNCAuthProxy)
+  [VNCAuthProxy](http://code.osuosl.org/projects/twisted-vncauthproxy)
   is part of Ganeti Web Manger and is not included with websockify.
 
-* Note 2: to use SSL/wss with python 2.5 or older, see the following
+* Note 2:
+  [Java-Websockify](https://github.com/jribble/Java-Websockify) is
+  a separate project maintained by Jarrod Ribble.
+
+* Note 3: to use SSL/wss with python 2.5 or older, see the following
   section on *Building the Python ssl module*.
 
 
@@ -144,8 +192,9 @@ Protocol draft/specification links:
 
 * [Hixie 75](http://tools.ietf.org/html/draft-hixie-thewebsocketprotocol-75)
 * [Hixie 76](http://tools.ietf.org/html/draft-hixie-thewebsocketprotocol-76)
-* [IETF/HyBi 07](http://tools.ietf.org/html/draft-ietf-hybi-thewebsocketprotocol-07)
-* [IETF/HyBi 10](http://tools.ietf.org/html/draft-ietf-hybi-thewebsocketprotocol-10)
-* [IETF/HyBi 17](http://tools.ietf.org/html/draft-ietf-hybi-thewebsocketprotocol-17)
+* [HyBi 07](http://tools.ietf.org/html/draft-ietf-hybi-thewebsocketprotocol-07)
+* [HyBi 10](http://tools.ietf.org/html/draft-ietf-hybi-thewebsocketprotocol-10)
+* [HyBi 17](http://tools.ietf.org/html/draft-ietf-hybi-thewebsocketprotocol-17)
+* [IETF 6455](http://tools.ietf.org/html/rfc6455)
 
 
