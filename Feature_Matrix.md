@@ -115,7 +115,7 @@ implementations compared with the primary python implementation.
         <th>yes</th>
         <th>yes</th>
         <th>yes</th>
-        <th>yes</th>
+        <td>no</td>
     </tr> <tr>
         <th>other / websockify.c</th>
         <th>yes</th>
@@ -147,7 +147,7 @@ implementations compared with the primary python implementation.
         <td>via inetd</td>
         <td>no</td>
         <td>no</td>
-        <td>no</td>
+        <th>yes</th>
     </tr> <tr>
         <th>other / websockify.clj</th>
         <td>no</td>
