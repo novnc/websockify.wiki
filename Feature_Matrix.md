@@ -97,11 +97,11 @@ implementations compared with the primary python implementation.
     </tr> <tr>
         <th>mod_websocket_tcp_proxy 5</th>
         <td>C</td>
-        <th>?</th>
+        <th>yes</th>
         <td>no</td>
-        <td>yes</td>
-        <td>optional</td>
-        <td>yes</td>
+        <th>yes</th>
+        <th>optional</th>
+        <th>yes</td>
         <th>yes</th>
     </tr>
 </table>
@@ -178,9 +178,9 @@ implementations compared with the primary python implementation.
         <td>no</td>
     </tr> <tr>
         <th>kumina/wsproxy</th>
-        <td>via inetd</td>
+        <th>via inetd</th>
         <td>no</td>
-        <td>via inetd</td>
+        <th>via inetd</th>
         <td>no</td>
         <td>no</td>
         <th>yes</th>
@@ -195,8 +195,16 @@ implementations compared with the primary python implementation.
     </tr> <tr>
         <th>Java-WebSockify</th>
         <td>no</td>
-        <td>yes</td>
+        <th>yes</th>
         <td>no</td>
+        <td>no</td>
+        <td>no</td>
+        <td>no</td>
+    </tr> <tr>
+        <th>mod_websocket_tcp_proxy 5</th>
+        <td>N/A</td>
+        <td>N/A</td>
+        <td>N/A</td>
         <td>no</td>
         <td>no</td>
         <td>no</td>
