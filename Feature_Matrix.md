@@ -89,8 +89,8 @@ implementations compared with the primary python implementation.
         <th>Java-WebSockify 4</th>
         <td>Java</td>
         <th>yes</th>
-        <td>no</td>
-        <td>no</td>
+        <td>yes</td>
+        <td>yes</td>
         <td>no</td>
         <td>no</td>
         <th>yes</th>
