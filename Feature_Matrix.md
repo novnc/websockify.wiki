@@ -201,7 +201,7 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
     </tr> <tr>
-        <th>mod_websocket_tcp_proxy 5</th>
+        <th>mod_websocket_tcp_proxy</th>
         <td>N/A</td>
         <td>N/A</td>
         <td>N/A</td>
