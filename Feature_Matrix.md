@@ -25,7 +25,7 @@ implementations compared with the primary python implementation.
     </tr> <tr>
         <th>websockify</th>
         <td>python</td>
-        <th>yes 4</th>
+        <th>yes 1</th>
         <th>yes</th>
         <th>yes</th>
         <th>yes</th>
@@ -68,7 +68,7 @@ implementations compared with the primary python implementation.
         <th>yes</th>
         <th>yes</th>
     </tr> <tr>
-        <th>kumina/wsproxy 1</th>
+        <th>kumina/wsproxy 2</th>
         <td>C</td>
         <td>no</td>
         <th>yes</th>
@@ -77,7 +77,7 @@ implementations compared with the primary python implementation.
         <th>yes</th>
         <th>yes</th>
     </tr> <tr>
-        <th>VNCAuthProxy 2</th>
+        <th>VNCAuthProxy 3</th>
         <td>python (twisted)</td>
         <th>yes</th>
         <td>no</td>
@@ -86,7 +86,7 @@ implementations compared with the primary python implementation.
         <th>yes</th>
         <th>yes</th>
     </tr> <tr>
-        <th>Java-WebSockify 3</th>
+        <th>Java-WebSockify 4</th>
         <td>Java</td>
         <th>yes</th>
         <td>no</td>
@@ -94,22 +94,35 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
         <th>yes</th>
+    </tr> <tr>
+        <th>mod_websocket_tcp_proxy 5</th>
+        <td>C</td>
+        <th>?</th>
+        <td>no</td>
+        <td>yes</td>
+        <td>optional</td>
+        <td>yes</td>
+        <th>yes</th>
     </tr>
 </table>
 
-* Note 1: [kumina/wsproxy](https://github.com/kumina/wsproxy) was created by Ed
+* Note 1: to use SSL/wss with python 2.5 or older, see the following
+  section on *Building the Python ssl module*.
+
+* Note 2: [kumina/wsproxy](https://github.com/kumina/wsproxy) was created by Ed
   Schouten. He wrote a [blog post](https://blog.kumina.nl/2011/06/proxying-and-multiplexing-novnc-using-wsproxy/) about this implemenation.
 
-* Note 2:
+* Note 3:
   [VNCAuthProxy](http://code.osuosl.org/projects/twisted-vncauthproxy)
   is part of Ganeti Web Manger and is not included with websockify.
 
-* Note 3:
+* Note 4:
   [Java-Websockify](https://github.com/jribble/Java-Websockify) is
   a separate project maintained by Jarrod Ribble.
 
-* Note 4: to use SSL/wss with python 2.5 or older, see the following
-  section on *Building the Python ssl module*.
+* Note 5:
+  [mod_websocket_tcp_proxy](http://blog.alex.org.uk/wp-uploads/mod_websocket_tcp_proxy.tar.gz) is
+  plugin for [apache-websocket](https://github.com/disconnect/apache-websocket) written by Alex Bligh and detailed in [this blog post](http://blog.alex.org.uk/2012/02/16/using-apache-websocket-to-proxy-tcp-connection/).
 
 
 ## Additional Features
