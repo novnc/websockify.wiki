@@ -136,6 +136,7 @@ implementations compared with the primary python implementation.
         <th>Session Record</th>
         <th>Program Wrap</th>
         <th>Multiple Targets</th>
+        <th>Run Once, Then Exit</th>
     </tr> <tr>
         <th>websockify</th>
         <th>yes</th>
@@ -144,6 +145,7 @@ implementations compared with the primary python implementation.
         <th>yes</th>
         <th>yes</th>
         <td>no</td>
+        <th>yes</th>
     </tr> <tr>
         <th>other / websockify.c</th>
         <th>yes</th>
@@ -152,6 +154,7 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
         <td>no</td>
+        <th>yes</th>
     </tr> <tr>
         <th>other / websockify.js</th>
         <th>yes</th>
@@ -160,6 +163,7 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
         <td>no</td>
+        <td>?</td>
     </tr> <tr>
         <th>other / websockify.rb</th>
         <td>no</td>
@@ -168,6 +172,7 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
         <td>no</td>
+        <td>?</td>
     </tr> <tr>
         <th>other / websockify.clj</th>
         <td>no</td>
@@ -176,6 +181,7 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
         <td>no</td>
+        <td>?</td>
     </tr> <tr>
         <th>kumina/wsproxy</th>
         <th>via inetd</th>
@@ -184,6 +190,7 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
         <th>yes</th>
+        <td>?</td>
     </tr> <tr>
         <th>VNCAuthProxy</th>
         <td>no</td>
@@ -192,6 +199,7 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
         <td>no</td>
+        <td>?</td>
     </tr> <tr>
         <th>Java-WebSockify</th>
         <td>no</td>
@@ -200,6 +208,7 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
         <td>no</td>
+        <td>?</td>
     </tr> <tr>
         <th>mod_websocket_tcp_proxy</th>
         <td>N/A</td>
@@ -208,6 +217,7 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
         <td>no</td>
+        <td>?</td>
     </tr>
 </table>
 
