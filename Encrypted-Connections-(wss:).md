@@ -20,7 +20,7 @@ Certificate problems will manifest in different ways in different browsers:
 * In Safari (desktop or iOS) the browser will often just refuse to connect and the connection to websockify is terminated.
 * In firefox, the browser will refuse to connect and websockify will close the connection and print a message similar to:
     handler exception: [Errno 1] _ssl.c:392: error:14094418:SSL routines:SSL3_READ_BYTES:tlsv1 alert unknown ca
-* In Chrome 19, the browser will refuse to connect and websockify will close the connection and print a message similar to:
+* In Chrome 19 and newer, the browser will refuse to connect and websockify will close the connection and print a message similar to:
     handler exception: [Errno 336265225] _ssl.c:351: error:140B0009:SSL routines:SSL_CTX_use_PrivateKey_file:PEM lib
 
 This means that the certificate used by the websockify for the encrypted connection is not properly signed for the domain it is running on (and firefox only shows the certificate error dialog for normal HTTPS URLs not for WebSocket connections).
