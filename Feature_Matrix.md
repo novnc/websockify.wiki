@@ -57,7 +57,7 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <th>76</th>
         <th>yes</th>
-        <td>no</td>
+        <td>yes</td>
     </tr> <tr>
         <th>other / websockify.clj</th>
         <td>Clojure</td>
@@ -144,7 +144,7 @@ implementations compared with the primary python implementation.
         <th>yes</th>
         <th>yes</th>
         <th>yes</th>
-        <td>no</td>
+        <td>yes</td>
         <th>yes</th>
     </tr> <tr>
         <th>other / websockify.c</th>
