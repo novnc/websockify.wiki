@@ -19,16 +19,16 @@ implementations compared with the primary python implementation.
         <th>SSL/wss</th>
         <th>Flash Policy Server</th>
         <th>Web Server</th>
-        <th>Hixie 75</th>
-        <th>Hixie 76 / HyBi 00</th>
+        <th>Hixie 75 / Hixie 76</th>
         <th>IETF 6455 / HyBi 07+</th>
+        <th>Binary Data</th>
     </tr> <tr>
         <th>websockify</th>
         <td>python</td>
         <th>yes 1</th>
         <th>yes</th>
         <th>yes</th>
-        <th>yes</th>
+        <th>75/76</th>
         <th>yes</th>
         <th>yes</th>
     </tr> <tr>
@@ -37,16 +37,16 @@ implementations compared with the primary python implementation.
         <th>yes</th>
         <th>yes</th>
         <td>no</td>
+        <th>75/76</th>
         <th>yes</th>
-        <th>yes</th>
-        <th>yes</th>
+        <td>no</td>
     </tr> <tr>
         <th>other / websockify.js</th>
         <td>Node.js</td>
         <td>no</td>
         <th>yes</th>
         <th>yes</th>
-        <td>no</td>
+        <th>76</th>
         <th>yes</th>
         <th>yes</th>
     </tr> <tr>
@@ -55,36 +55,36 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
         <td>no</td>
+        <th>76</th>
+        <th>yes</th>
         <td>no</td>
-        <th>yes</th>
-        <th>yes</th>
     </tr> <tr>
         <th>other / websockify.clj</th>
         <td>Clojure</td>
         <td>?</td>
         <td>no</td>
         <th>yes</th>
-        <td>?</td>
+        <th>?/76</th>
         <th>yes</th>
-        <th>yes</th>
+        <td>no</td>
     </tr> <tr>
         <th>kumina/wsproxy 2</th>
         <td>C</td>
         <td>no</td>
         <th>yes</th>
         <td>no</td>
+        <th>76</th>
+        <th>yes</th>
         <td>no</td>
-        <th>yes</th>
-        <th>yes</th>
     </tr> <tr>
         <th>VNCAuthProxy 3</th>
         <td>python (twisted)</td>
         <th>yes</th>
         <td>no</td>
         <td>no</td>
+        <th>76</th>
+        <th>yes</th>
         <td>no</td>
-        <th>yes</th>
-        <th>yes</th>
     </tr> <tr>
         <th>Java-WebSockify 4</th>
         <td>Java</td>
@@ -92,17 +92,17 @@ implementations compared with the primary python implementation.
         <td>yes</td>
         <td>yes</td>
         <td>no</td>
-        <td>no</td>
         <th>yes</th>
+        <td>no</td>
     </tr> <tr>
         <th>mod_websocket_tcp_proxy 5</th>
         <td>C</td>
         <th>yes</th>
         <td>no</td>
         <th>yes</th>
-        <th>optional</th>
-        <th>yes</td>
+        <th>75/76</td>
         <th>yes</th>
+        <td>no</td>
     </tr>
 </table>
 
