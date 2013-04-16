@@ -32,3 +32,14 @@ This means that the certificate used by the websockify for the encrypted connect
 If you are using a self-signed certificate, you can force the browser to recognize the certificate by browsing directly to the WebSocket port using a regular HTTPS URL. The certificate warning message should be shown.
 
 For example, in firefox, click "I Understand the Risks", then click "Add Exception...", then select "Permanently store this exception", and finally click "Confirm Security Exception". The certificate should now be permanently accepted by firefox for both HTTPS and WebSocket WSS connections. The method should be similar in Safari for accepting a self-signed certificate.
+
+# Self-signed certificates with iOS (iPod/iPhone/iPad/)
+In order to use a self-signed certificate with iOS, there are two additional requirements:
+* The certificate subject "common name" must match the hostname. 
+* The certificate must be imported manually. 
+
+There are two known ways of importing the certificate:
+* Provide a link to the cert on a web page. 
+* Attach the cert to an email. Open up the email from the iOS device, touch the attachment and the wizard to import it will show up. 
+
+After doing this, you will have a "Profile" installed, and encrypted websockets should work. 
