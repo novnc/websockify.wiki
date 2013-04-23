@@ -1,6 +1,6 @@
 ### Wiki Pages
 
-- [[Feature Matri|Feature_Matrix]] - primary python version
+- [[Feature Matrix|Feature_Matrix]] - primary python version
   compared to other websockify implementations (C, Node.js, Clojure,
   etc)
 
