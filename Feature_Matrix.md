@@ -103,6 +103,15 @@ implementations compared with the primary python implementation.
         <th>75/76</td>
         <th>yes</th>
         <td>no</td>
+    </tr><tr>
+        <th>websockify-nginx-module 6</th>
+        <td>C</td>
+        <th>yes</th>
+        <td>no</td>
+        <th>yes</th>
+        <th>no</td>
+        <th>yes</th>
+        <td>no</td>
     </tr>
 </table>
 
@@ -124,6 +133,9 @@ implementations compared with the primary python implementation.
   [mod_websocket_tcp_proxy](http://blog.alex.org.uk/wp-uploads/mod_websocket_tcp_proxy.tar.gz) is
   plugin for [apache-websocket](https://github.com/disconnect/apache-websocket) written by Alex Bligh and detailed in [this blog post](http://blog.alex.org.uk/2012/02/16/using-apache-websocket-to-proxy-tcp-connection/).
 
+* Note 6:
+  [websockify-nginx-module](https://github.com/tg123/websockify-nginx-module) is
+  module for [nginx](http://nginx.org/) written by Boshi Lian and Hao Chen
 
 ## Additional Features
 
@@ -218,6 +230,15 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
         <td>?</td>
+    </tr><tr>
+        <th>websockify-nginx-module</th>
+        <td>via nginx</td>
+        <td>via nginx</td>
+        <td>via nginx</td>
+        <td>via nginx-lua</td>
+        <td>no</td>
+        <td>via nginx-lua</td>
+        <td>?</td>
     </tr>
 </table>
 
@@ -231,5 +252,4 @@ Protocol draft/specification links:
 * [HyBi 10](http://tools.ietf.org/html/draft-ietf-hybi-thewebsocketprotocol-10)
 * [HyBi 17](http://tools.ietf.org/html/draft-ietf-hybi-thewebsocketprotocol-17)
 * [IETF 6455](http://tools.ietf.org/html/rfc6455)
-
 
