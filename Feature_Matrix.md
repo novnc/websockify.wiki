@@ -57,7 +57,7 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <th>76</th>
         <th>yes</th>
-        <td>yes</td>
+        <th>yes</th>
     </tr> <tr>
         <th>other / websockify.clj</th>
         <td>Clojure</td>
@@ -89,8 +89,8 @@ implementations compared with the primary python implementation.
         <th>Java-WebSockify 4</th>
         <td>Java</td>
         <th>yes</th>
-        <td>yes</td>
-        <td>yes</td>
+        <th>yes</th>
+        <th>yes</th>
         <td>no</td>
         <th>yes</th>
         <td>no</td>
@@ -175,7 +175,7 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
         <td>no</td>
-        <td>?</td>
+        <td>no</td>
     </tr> <tr>
         <th>other / websockify.rb</th>
         <td>no</td>
@@ -184,7 +184,7 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
         <td>no</td>
-        <td>?</td>
+        <td>no</td>
     </tr> <tr>
         <th>other / websockify.clj</th>
         <td>no</td>
@@ -193,7 +193,7 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
         <td>no</td>
-        <td>?</td>
+        <td>no</td>
     </tr> <tr>
         <th>kumina/wsproxy</th>
         <th>via inetd</th>
@@ -202,7 +202,7 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
         <th>yes</th>
-        <td>?</td>
+        <td>no</td>
     </tr> <tr>
         <th>VNCAuthProxy</th>
         <td>no</td>
@@ -211,7 +211,7 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
         <td>no</td>
-        <td>?</td>
+        <td>no</td>
     </tr> <tr>
         <th>Java-WebSockify</th>
         <td>no</td>
@@ -220,7 +220,7 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
         <td>no</td>
-        <td>?</td>
+        <td>no</td>
     </tr> <tr>
         <th>mod_websocket_tcp_proxy</th>
         <td>N/A</td>
@@ -229,16 +229,16 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
         <td>no</td>
-        <td>?</td>
+        <td>no</td>
     </tr><tr>
         <th>websockify-nginx-module</th>
-        <td>via nginx</td>
-        <td>via nginx</td>
-        <td>via nginx</td>
-        <td>via nginx-lua</td>
+        <th>via nginx</th>
+        <th>via nginx</th>
+        <th>via nginx</th>
+        <th>via nginx-lua</th>
         <td>no</td>
-        <td>via nginx-lua</td>
-        <td>?</td>
+        <th>via nginx-lua</th>
+        <td>no</td>
     </tr>
 </table>
 
