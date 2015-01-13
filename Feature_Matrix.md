@@ -111,7 +111,7 @@ implementations compared with the primary python implementation.
         <th>yes</th>
         <th>no</td>
         <th>yes</th>
-        <td>no</td>
+        <td>yes</td>
     </tr>
 </table>
 
