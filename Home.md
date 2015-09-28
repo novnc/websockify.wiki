@@ -10,4 +10,4 @@
 
 - [[Windows Websockify Service|Windows-Websockify-Service]]
 
-- [[Token based target selection (TokenFile plugins)|Token-based-target-selection-(TokenFile-plugins)]]
+- [[Token based target selection (TokenFile plugins)|Token-based-target-selection]]
