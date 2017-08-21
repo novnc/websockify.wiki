@@ -22,115 +22,32 @@ is read using the 'rQ*' methods.
 
 The methods and callbacks supported by WebSock are:
 
-<table>
-    <tr>
-        <td colspan=3><em>Methods</em></td>
-    </tr>
-    <tr>
-        <th>name</th><th>parameters</th><th>description</th>
-    </tr>
-    <tr>
-        <td>on</td> <td>(evt, handler)</td>
-        <td>Add a callback handler for event name evt</td>
-    </tr>
-    <tr>
-        <td>open</td> <td>(uri)</td>
-        <td>Connect to the WebSockets server at uri</td>
-    </tr>
-    <tr>
-        <td>close</td> <td>()</td>
-        <td>Disconnect from the WebSockets server</td>
-    </tr>
-    <tr>
-        <td>get_sQ</td> <td>()</td>
-        <td>Returns a direct reference to the send queue</td>
-    </tr>
-    <tr>
-        <td>get_rQ</td> <td>()</td>
-        <td>Returns a direct reference to the receive queue</td>
-    </tr>
-    <tr>
-        <td>get_rQi</td> <td>()</td>
-        <td>Returns the receive queue index</td>
-    </tr>
-    <tr>
-        <td>set_rQi</td> <td>()</td>
-        <td>Set the receive queue index</td>
-    </tr>
-    <tr>
-        <td>rQlen</td> <td>()</td>
-        <td>Return the number of unread bytes on the receive queue</td>
-    </tr>
-    <tr>
-        <td>rQpeek8</td> <td>()</td>
-        <td>Return the first byte of the receive queue without moving the index</td>
-    </tr>
-    <tr>
-        <td>rQshift8</td> <td>()</td>
-        <td>Shift off and return a byte from the receive queue</td>
-    </tr>
-    <tr>
-        <td>rQunshift8</td> <td>(num)</td>
-        <td>Unshift a byte onto the head of the receive queue</td>
-    </tr>
-    <tr>
-        <td>rQshift16</td> <td>()</td>
-        <td>Shift off and return a 16-bit word byte from the receive queue</td>
-    </tr>
-    <tr>
-        <td>rQshift32</td> <td>()</td>
-        <td>Shift off and return a 32-bit word byte from the receive queue</td>
-    </tr>
-    <tr>
-        <td>rQshiftStr</td> <td>(len)</td>
-        <td>Shift off and return len bytes converted to a String from the receive queue</td>
-    </tr>
-    <tr>
-        <td>rQshiftBytes</td> <td>(len)</td>
-        <td>Shift off and return len bytes as an Array of bytes from the receive queue</td>
-    </tr>
-    <tr>
-        <td>rQslice</td> <td>(start, end)</td>
-        <td>Return an Array of bytes from start to end relative to the receive queue index</td>
-    </tr>
-    <tr>
-        <td>rQwait</td> <td>(msg, num, goback)</td>
-        <td>If receive queue has num bytes left return false, otherwise return false</td>
-    </tr>
-    <tr>
-        <td>flush</td> <td>()</td>
-        <td>Try sending any pending data from the send queue</td>
-    </tr>
-    <tr>
-        <td>send</td> <td>(array)</td>
-        <td>Add an array of bytes to the send queue and try to flush</td>
-    </tr>
-    <tr>
-        <td>send_string</td> <td>(str)</td>
-        <td>Add a string (decode to bytes) to the send queue and try to flush</td>
-    </tr>
-
-    <tr><td colspan=3>&nbsp;</td></tr>
-    <tr>
-        <td colspan=3><em>Callbacks</em></td>
-    </tr>
-    <tr>
-        <th>name</th><th>parameters</th><th>description</th>
-    </tr>
-    <tr>
-        <td>open</td> <td>()</td>
-        <td>A connection was established to the WebSockets server</td>
-    </tr>
-    <tr>
-        <td>message</td> <td>()</td>
-        <td>A message has been received, decoded and added to the receive queue</td>
-    </tr>
-    <tr>
-        <td>close</td> <td>(event)</td>
-        <td>The connection has closed with event</td>
-    </tr>
-    <tr>
-        <td>error</td> <td>(event)</td>
-        <td>An error has occurred with event</td>
-    </tr>
-</table>
+Methods
+name		parameters		description
+on		(evt, handler)		Add a callback handler for event name evt
+open		(uri)			Connect to the WebSockets server at uri
+close		()			Disconnect from the WebSockets server
+get_sQ		()			Returns a direct reference to the send queue
+get_rQ		()			Returns a direct reference to the receive queue
+get_rQi		()			Returns the receive queue index
+set_rQi		()			Set the receive queue index
+rQlen		()			Return the number of unread bytes on the receive queue
+rQpeek8		()			Return the first byte of the receive queue without moving the index
+rQshift8	()			Shift off and return a byte from the receive queue
+rQunshift8	(num)			Unshift a byte onto the head of the receive queue
+rQshift16	()			Shift off and return a 16-bit word byte from the receive queue
+rQshift32	()			Shift off and return a 32-bit word byte from the receive queue
+rQshiftStr	(len)			Shift off and return len bytes converted to a String from the receive queue
+rQshiftBytes	(len)			Shift off and return len bytes as an Array of bytes from the receive queue
+rQslice		(start, end)		Return an Array of bytes from start to end relative to the receive queue index
+rQwait		(msg, num, goback)	If receive queue has num bytes left return false, otherwise return false
+flush		()			Try sending any pending data from the send queue
+send		(array)			Add an array of bytes to the send queue and try to flush
+send_string	(str)			Add a string (decode to bytes) to the send queue and try to flush
+ 
+Callbacks
+name		parameters		description
+open		()			A connection was established to the WebSockets server
+message		()			A message has been received, decoded and added to the receive queue
+close		(event)			The connection has closed with event
+error		(event)			An error has occurred with event
