@@ -33,8 +33,7 @@ Given the above config file and request line, websockify will attempt to connect
 
 - The ```--token-source``` option can refer to a single file, in which case only that file is used for the configuration.
 - The ```TokenFile``` plugin scans and reads the configuration file(s) for every new connection. Alternately you can use the ```ReadOnlyTokenFile``` plugin which will only read the configuration once for the first new connection. Using the ```TokenFile``` plugin allows the administrator to dynamically add and remove configuration for websockify. One common pattern is to use a file per token/target pair which allows removal of that target without the need to parse a config file containing multiple token/targets.
-- If you are using websockify with noVNC, the token may be passed either as part of the "path" query parameter, or (since [kanaka/noVNC@17042f8](https://github.com/kanaka/noVNC/commit/17042f8dbabd39e9b4244a3d8c4295e8770f1a7)) via the "token" query parameter on the page.
-
+- If you are using websockify with noVNC, the token may be passed as part of the "path" query parameter.
 ### Custom Plugins
 
 Custom plugins should match the format of the `BasePlugin` class found in [websockify/token_plugins.py](https://github.com/kanaka/websockify/blob/master/websockify/token_plugins.py).  Namely, they should implement an `__init__(self, src)` method (where `src` is the value of `--token-source`), and a `lookup(self, token)` method which either returns a `(host, port)` tuple, or `None`.
