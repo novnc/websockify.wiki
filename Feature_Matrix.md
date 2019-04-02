@@ -43,7 +43,7 @@ implementations compared with the primary python implementation.
     </tr> <tr>
         <th>other / websockify.js</th>
         <td>Node.js</td>
-        <td>no</td>
+        <td>yes</td>
         <th>yes</th>
         <th>yes</th>
         <th>76</th>
