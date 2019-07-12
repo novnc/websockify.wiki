@@ -6,8 +6,6 @@
 
 - [[websock.js API|websock.js]]
 
-- [[Compiling Websockify as Windows Executable|Compiling-Websockify-as-Windows-Executable]]
-
-- [[Windows Websockify Service|Windows-Websockify-Service]]
+- [[Compiling Websockify as Windows Executable|Compiling-Websockify-as-Windows-Executable-(not-working-nowadays)]]
 
 - [[Token based target selection (TokenFile plugins)|Token-based-target-selection]]
