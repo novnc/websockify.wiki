@@ -1,7 +1,7 @@
 ## Implementations of websockify
 
-The primary implementation of websockify is in python. There are also
-alternative implementations in the `other/` subdirectory. The python
+The primary implementation of websockify is in python, this repo. There are also
+alternative implementations in the [novnc/websockify-js](https://github.com/novnc/websockify-js) and [novnc/websockify-other](https://github.com/novnc/websockify-other) repos. The python
 implementation should be considered the supported websockify implementation.
 The alternate implementations are for experimentation and reference.
 
@@ -25,14 +25,23 @@ implementations compared with the primary python implementation.
     </tr> <tr>
         <th>websockify</th>
         <td>python</td>
-        <th>yes 1</th>
+        <th>yes</th>
         <th>yes</th>
         <th>yes</th>
         <th>75/76</th>
         <th>yes</th>
         <th>yes</th>
     </tr> <tr>
-        <th>other / websockify.c</th>
+        <th><a href="https://github.com/novnc/websockify-js">websockify-js</a></th>
+        <td>Node.js</td>
+        <th>yes</th>
+        <th>yes</th>
+        <th>yes</th>
+        <th>76</th>
+        <th>yes</th>
+        <th>yes</th>
+    </tr> <tr>
+        <th><a href="https://github.com/novnc/websockify-other/tree/master/c">websockify-other/c</a></th>
         <td>C</td>
         <th>yes</th>
         <th>yes</th>
@@ -41,16 +50,7 @@ implementations compared with the primary python implementation.
         <th>yes</th>
         <td>no</td>
     </tr> <tr>
-        <th>other / websockify.js</th>
-        <td>Node.js</td>
-        <td>yes</td>
-        <th>yes</th>
-        <th>yes</th>
-        <th>76</th>
-        <th>yes</th>
-        <th>yes</th>
-    </tr> <tr>
-        <th>other / websockify.rb</th>
+        <th><a href="https://github.com/novnc/websockify-other/tree/master/ruby">websockify-other/ruby</a></th>
         <td>Ruby</td>
         <td>no</td>
         <td>no</td>
@@ -59,7 +59,7 @@ implementations compared with the primary python implementation.
         <th>yes</th>
         <th>yes</th>
     </tr> <tr>
-        <th>other / websockify.clj</th>
+        <th><a href="https://github.com/novnc/websockify-other/tree/master/clojure">websockify-other/clojure</a></th>
         <td>Clojure</td>
         <td>?</td>
         <td>no</td>
@@ -109,9 +109,9 @@ implementations compared with the primary python implementation.
         <th>yes</th>
         <td>no</td>
         <th>yes</th>
-        <th>no</td>
+        <td>no</td>
         <th>yes</th>
-        <td>yes</td>
+        <th>yes</th>
     </tr>
 </table>
 
@@ -156,19 +156,10 @@ implementations compared with the primary python implementation.
         <th>yes</th>
         <th>yes</th>
         <th>yes</th>
-        <td>yes</td>
+        <th>yes</th>
         <th>yes</th>
     </tr> <tr>
-        <th>other / websockify.c</th>
-        <th>yes</th>
-        <td>no</td>
-        <th>yes</th>
-        <td>no</td>
-        <td>no</td>
-        <td>no</td>
-        <th>yes</th>
-    </tr> <tr>
-        <th>other / websockify.js</th>
+        <th><a href="https://github.com/novnc/websockify-js">websockify-js</a></th>
         <th>yes</th>
         <td>no</td>
         <td>no</td>
@@ -177,7 +168,16 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
     </tr> <tr>
-        <th>other / websockify.rb</th>
+        <th><a href="https://github.com/novnc/websockify-other/tree/master/c">websockify-other/c</a></th>
+        <th>yes</th>
+        <td>no</td>
+        <th>yes</th>
+        <td>no</td>
+        <td>no</td>
+        <td>no</td>
+        <th>yes</th>
+    </tr> <tr>
+        <th><a href="https://github.com/novnc/websockify-other/tree/master/ruby">websockify-other/ruby</a></th>
         <td>no</td>
         <td>no</td>
         <td>no</td>
@@ -186,7 +186,7 @@ implementations compared with the primary python implementation.
         <td>no</td>
         <td>no</td>
     </tr> <tr>
-        <th>other / websockify.clj</th>
+        <th><a href="https://github.com/novnc/websockify-other/tree/master/clojure">websockify-other/clojure</a></th>
         <td>no</td>
         <th>yes</th>
         <td>no</td>
