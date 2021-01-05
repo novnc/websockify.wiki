@@ -44,6 +44,8 @@ There are two known ways of importing the certificate:
 
 After doing this, you will have a "Profile" installed, and encrypted websockets should work. 
 
+**WARNING:** This is very insecure as that certificate can now be used to spoof any site the device visits. It should only be used for testing and the certificate should be removed from the device afterwards.
+
 # Other info
 
 See [issue 124](https://github.com/kanaka/noVNC/issues/124) for more discussion of encrypted connection issues.
